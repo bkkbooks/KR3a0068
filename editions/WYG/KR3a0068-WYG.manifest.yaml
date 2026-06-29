@@ -1,0 +1,136 @@
+canonical_identifier: bkk:krp/KR3a0068/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR3a0068/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 東宮備覽
+  date: '2015-08-24 22:59:41.466286'
+  source:
+    repository: kanripo
+    path: KR3a0068
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3a0068_000-WYG.yaml, hash: 'sha256:0dffe2b0e7c474d848070b3cc493680bbca93ca4fad2ce8660f39c018d5900b2'}
+  - {seq: 1, filename: KR3a0068_001-WYG.yaml, hash: 'sha256:051fae8f8ae1bae33d6ac01eb8ac6c7fdee79475f965040c5cea866cd7f366af'}
+  - {seq: 2, filename: KR3a0068_002-WYG.yaml, hash: 'sha256:eff601d5874dd7363d6056fa6c763079d40d02fb34c404997207f903828f0ce7'}
+  - {seq: 3, filename: KR3a0068_003-WYG.yaml, hash: 'sha256:b6c1426a27fd6899b0da58fa5c38dba7b46e2b94d6ba7ab621a45b6fb5a00edc'}
+  - {seq: 4, filename: KR3a0068_004-WYG.yaml, hash: 'sha256:5de749d53ad0f0003a1c607988e5c0a93eb336cf17de6cb6319f564fa2f88fc6'}
+  - {seq: 5, filename: KR3a0068_005-WYG.yaml, hash: 'sha256:1347aec72f97833ff224077e51e9ed4c82b699c4102c55c0eb38f7a137f35473'}
+  - {seq: 6, filename: KR3a0068_006-WYG.yaml, hash: 'sha256:09e454027c546ab29ce2acec84618e8fe01e38e0b9f24e5990ccd02667050de3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3a0068_000-WYG.markers.yaml, hash: 'sha256:cd500b398910351c23542f37d487974864ca958b56d8459b3f02ef711c091a70'}
+  - {seq: 1, role: markers, filename: assets/KR3a0068_001-WYG.markers.yaml, hash: 'sha256:d911d8c6fb8b0aa3e5471c635d3740c570c4b94c2a0d729b785bbb68a73763b4'}
+  - {seq: 2, role: markers, filename: assets/KR3a0068_002-WYG.markers.yaml, hash: 'sha256:80b929f0484d3d62d63af950989343f56870ebcaa91858ef461d6ae6ab449b11'}
+  - {seq: 3, role: markers, filename: assets/KR3a0068_003-WYG.markers.yaml, hash: 'sha256:7df5f26e332c1b4891cf2bd8c885088796a2c0f0d6a918e34a73a52a39c707b0'}
+  - {seq: 4, role: markers, filename: assets/KR3a0068_004-WYG.markers.yaml, hash: 'sha256:d895bb5d05cee97a11859703ce9d662ef0bda7525c7b03bdbfc29490571a8d9b'}
+  - {seq: 5, role: markers, filename: assets/KR3a0068_005-WYG.markers.yaml, hash: 'sha256:b396d938379dc6d696289b7bfef6f538985f25e8f38a45d567eb158ce3f44ae6'}
+  - {seq: 6, role: markers, filename: assets/KR3a0068_006-WYG.markers.yaml, hash: 'sha256:00da35e860ab165be950d037d615b534c2d894c6d936b94b343ff2829ee5cf53'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3a0068_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 360
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3a0068_WYG_000-3a
+    span:
+    - body
+    - 360
+    - 749
+  label: 進東宫備覽表
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3a0068_WYG_000-5a
+    span:
+    - body
+    - 749
+    - 1239
+  label: 進東宫備覽序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3a0068_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 404
+  label: 進備覽後上宰相劄子
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3a0068_WYG_001-3a
+    span:
+    - body
+    - 404
+    - 2286
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3a0068_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 1651
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3a0068_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 1879
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3a0068_WYG_004-1a
+    span:
+    - body
+    - 0
+    - 2448
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3a0068_WYG_005-1a
+    span:
+    - body
+    - 0
+    - 3197
+  label: 卷五
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3a0068_WYG_006-1a
+    span:
+    - body
+    - 0
+    - 1971
+  label: 卷六
+  type: section
+  level: 1
+hash: sha256:788a728d44edcd5d979563389af86205f0e2aa57b949416f56b1c26265cae3be
